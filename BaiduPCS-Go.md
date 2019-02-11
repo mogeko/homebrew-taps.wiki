@@ -1,5 +1,3 @@
-# BaiduPCS-Go
-
 仿 Linux shell 文件处理命令的百度网盘命令行客户端。
 
 Github: [iikira/BaiduPCS-Go](https://github.com/iikira/BaiduPCS-Go)
