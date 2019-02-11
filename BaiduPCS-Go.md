@@ -10,7 +10,7 @@ Version: v3.5.6
 
 ```
 brew install baidupcs-go
-```BaiduPCS-Go
+```
 
 ## Use
 
