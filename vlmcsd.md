@@ -28,17 +28,38 @@ brew install vlmcsd
 ```
 
 ## Use
+### 基本使用
 
-启动 vlmcsd (端口默认为：1688)
+启动 vlmcsd (端口默为 1688):
 
 ```
 vlmcsd
 ```
 
-测试是否启动成功
+测试是否启动成功:
 
 ```
 vlmcs
 ```
 
-更多操作请参考 [README.md](https://github.com/Wind4/vlmcsd/blob/master/README) 或 `man` 手册。
+### 更多操作
+
+更多操作请参考 `man` 手册。
+
+查看 `vlmcsd` 的相关手册：
+
+```
+man 8 vlmcsd
+```
+
+查看 `vlmcs` 的相关手册：
+
+```
+man 1 vlmcs
+```
+
+查看 KMS 的相关手册：
+
+```
+man 7 vlmcs
+```
