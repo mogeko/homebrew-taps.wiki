@@ -1,9 +1,9 @@
 > <https://github.com/shadowsocks/shadowsocks>
-
+> 
 > Github: [shadowsocks-backup/shadowsocks](https://github.com/shadowsocks-backup/shadowsocks)
-
+> 
 > Author: [clowwindy](https://github.com/clowwindy)
-
+> 
 > Version: 2.8.2
 
 **shadowsocks 项目已经停止开发！！！**
