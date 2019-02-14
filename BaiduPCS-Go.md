@@ -1,10 +1,8 @@
+> Github: [iikira/BaiduPCS-Go](https://github.com/iikira/BaiduPCS-Go)<br>
+> Author: [iikira](https://github.com/iikira)<br>
+> Version: v3.5.6<br>
+
 仿 Linux shell 文件处理命令的百度网盘命令行客户端。
-
-Github: [iikira/BaiduPCS-Go](https://github.com/iikira/BaiduPCS-Go)
-
-Author: [iikira](https://github.com/iikira)
-
-Version: v3.5.6
 
 ## Install
 
