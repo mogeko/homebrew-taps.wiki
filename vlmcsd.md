@@ -1,3 +1,8 @@
+> <http://forums.mydigitallife.info/threads/50234><br>
+> Github: [Wind4/vlmcsd](https://github.com/Wind4/vlmcsd)<br>
+> Author: [Wind4](https://github.com/Wind4)<br>
+> Version: svn1112<br>
+
 **vlmcsd** is a fully Microsoft compatible KMS server that provides product activation services to clients. It is meant as a drop-in replacement for a Microsoft KMS server (Windows computer with KMS key entered). It currently supports KMS protocol versions 4, 5 and 6.
 
 **vlmcsd** is designed to run on POSIX compatible operating systens. It only requires a basic C library with a BSD-style sockets API and either **fork(2)** or **pthreads(7)**. That allows it to run on most embedded systems like routers, NASes, mobile phones, tablets, TVs, settop boxes, etc. Some efforts have been made that it also runs on Windows.
@@ -13,21 +18,13 @@ The followong features that require that vlmcsd is permanently loaded will not w
 - You cannot maintain a client list (option **-M1**)
 - EPID Randomization Level 1 (option **-r1**) works like Level 2 (**-r2**). You may want to use Level 0 (**-r0**) or custom EPIDs (options **-w**, **-G**, **-0**, **-3** and **-6**) instead.
 
-<http://forums.mydigitallife.info/threads/50234>
-
-Github: [Wind4/vlmcsd](https://github.com/Wind4/vlmcsd)
-
-Author: [Wind4](https://github.com/Wind4)
-
-Version: svn1112
-
 ## Install
 
 ```
 brew install vlmcsd
 ```
 
-## Use
+## Usage
 ### 基本使用
 
 启动 vlmcsd (端口默为 1688):
