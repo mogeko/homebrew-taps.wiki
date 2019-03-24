@@ -2,7 +2,7 @@
 > Author: [DimitarPetrov](https://github.com/DimitarPetrov)<br>
 > Version: v1.0<br>
 
-将任意文件隐藏到一张图片里的命令工具。
+一个将任意文件隐藏到一张图片里的命令工具。
 
 ## Install
 
