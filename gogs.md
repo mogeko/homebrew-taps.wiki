@@ -1,6 +1,6 @@
 > <https://gogs.io><br>
 > Github: [gogs/gogs](https://github.com/gogs/gogs)<br>
-> Author: [Unknown](https://github.com/Unknwon)
+> Author: [Unknown](https://github.com/Unknwon)<br>
 > Version: v0.11.86
 
 Gogs 是一款极易搭建的自助 Git 服务。
