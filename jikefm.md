@@ -3,3 +3,10 @@
 > Version: v0.3.1<br>
 
 即刻电台，一个摸鱼的小工具
+
+## Install
+
+```
+brew install jikefm
+```
+
