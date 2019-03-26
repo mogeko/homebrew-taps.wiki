@@ -2,7 +2,7 @@
 > Author: [asciimoo](https://github.com/asciimoo)<br>
 > Version: v0.4.0<br>
 
-Interactive cli tool for HTTP inspection
+一款用于调试 HTTP 请求的交互式命令行工具，可以用来检查和修改请求。
 
 ## Install
 
