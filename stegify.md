@@ -1,6 +1,6 @@
 > Github: [DimitarPetrov/stegify](https://github.com/DimitarPetrov/stegify)<br>
 > Author: [DimitarPetrov](https://github.com/DimitarPetrov)<br>
-> Version: v1.0<br>
+> Version: v1.1<br>
 
 一个将任意文件隐藏到一张图片里的命令工具。
 
