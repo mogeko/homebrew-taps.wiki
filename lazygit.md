@@ -1,6 +1,6 @@
 > Github: [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit)<br>
 > Author: [jesseduffield](https://github.com/jesseduffield)<br>
-> Version: v0.14.3<br>
+> Version: v0.14.4<br>
 
 simple terminal UI for git commands
 
