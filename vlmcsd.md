@@ -1,7 +1,7 @@
 > <http://forums.mydigitallife.info/threads/50234><br>
 > Github: [Wind4/vlmcsd](https://github.com/Wind4/vlmcsd)<br>
 > Author: [Wind4](https://github.com/Wind4)<br>
-> Version: svn1112<br>
+> Version: svn1113<br>
 
 **vlmcsd** is a fully Microsoft compatible KMS server that provides product activation services to clients. It is meant as a drop-in replacement for a Microsoft KMS server (Windows computer with KMS key entered). It currently supports KMS protocol versions 4, 5 and 6.
 
